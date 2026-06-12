@@ -1,0 +1,74 @@
+h1 {
+    text-align: center; 
+    font-family: sans-serif; 
+    font-weight: bold; 
+    font-size: 50px; 
+}
+
+.quote {
+    text-align: center; 
+    font-family: sans-serif; 
+    font-family: 30px; 
+}
+
+.quote a {
+    text-decoration: none; 
+    color: black; 
+}
+
+.importBtn {
+    display: block; 
+    margin-left: auto; 
+    margin-right: auto; 
+    height: 200px; 
+    width: 400px;  
+}
+
+.footer a {
+    display: block;  
+    text-decoration: none; 
+    color: black; 
+}
+
+.table {
+    margin-bottom: 20px;  
+    margin-left: auto; 
+    margin-right: auto; 
+    border: 1px solid black; 
+}
+
+.table td, th {
+    border: 1px solid black; 
+}
+
+.import-table {
+    margin-left: auto; 
+    margin-right: auto; 
+    border: 1px solid black; 
+}
+
+.import-table th, td {
+    border: 1px solid black; 
+}
+
+.add-button {   
+    margin-top: 20px; 
+    width: 75px; 
+    height: 40px; 
+}
+
+.add-btn {
+    display: flex; 
+    flex-direction: row; 
+    justify-content: center; 
+    gap: 10px; 
+}
+
+.export-button {
+    display: block; 
+    margin-left: auto; 
+    margin-right: auto; 
+    width: 70%; 
+    height: 35px; 
+    margin-top: 20px; 
+}

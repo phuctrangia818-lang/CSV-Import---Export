@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Export - Import</title>
+    <link rel="stylesheet" href="style.css"  >
+</head>
+<body>
+    <header>
+        <h1>CSV FILE MANAGER</h1>
+        <p class="quote" >Inspired by<a href="https://www.geeksforgeeks.org/javascript/create-a-data-export-and-import-using-html-css-and-javascript/" target="_blank" >GeeksForGeeks</a></p>
+    </header>
+    <hr>
+    <main>
+        <section>
+        <table class="table" ></table>
+        <input type="file" id="csv" style="display: none;" >
+        <button id="importBtn" class="importBtn" >Upload CSV Files</button>
+        </section>
+        <hr>
+        <section>
+            <table class="import-table" id="importTable" >
+                <thead>
+                    <tr>
+                        <td contenteditable="true" class="square" >Column 1</td>
+                        <td contenteditable="true" class="square"  >Column 2</td>
+                        <td contenteditable="true" class="square"   >Column 3</td>
+                        <td contenteditable="true" class="square"   >Column 4</td> 
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td contenteditable="true" class="square"   ></td>
+                        <td contenteditable="true" class="square"  ></td>
+                        <td contenteditable="true" class="square"   ></td>
+                        <td contenteditable="true" class="square"   ></td>
+                    </tr>
+                    <tr>
+                        <td contenteditable="true" class="square"   ></td>
+                        <td contenteditable="true" class="square"   ></td>
+                        <td contenteditable="true" class="square"   ></td>
+                        <td contenteditable="true" class="square"   ></td>
+                    </tr>
+                    <tr>
+                        <td contenteditable="true" class="square"   ></td>
+                        <td contenteditable="true" class="square"   ></td>
+                        <td contenteditable="true" class="square"   ></td>
+                        <td contenteditable="true" class="square"   ></td>
+                    </tr>
+                    <tr>
+                        <td contenteditable="true" class="square"   ></td>
+                        <td contenteditable="true" class="square"   ></td>
+                        <td contenteditable="true" class="square"  ></td>
+                        <td contenteditable="true" class="square"  ></td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="add-btn" >
+            <button class="add-button" id="newRow" >Add Row</button>
+            <button class="add-button" id="removeRow" >Remove Row</button>
+            <button class="add-button" id="newCol"  >Add Column</button>
+            <button class="add-button" id="removeCol" >Remove Column</button>
+            </div>
+            <button class="export-button" id="exportBtn" >EXPORT</button>
+        </section>
+    </main>
+    <hr>
+    <footer>
+        <address class="footer" >
+            <a href="mailto:trangia818@gmail.com" target="_blank" >My Email: trangia818@gmail.com</a>
+            <a href="tel:+84 813 112 013" target="_blank" >My Phone Number: +84 813 112 013</a>
+            <a href="https://github.com" target="_blank" >My Github</a>
+        </address>
+    </footer>
+</body>
+<script src="script.js" ></script>
+</html>
